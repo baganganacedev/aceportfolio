@@ -86,11 +86,18 @@
       )
       .join("");
 
+    const canaryText = [
+      "i specialize on bananas chip cooking.",
+      "Dinuguan is a rich, savory Filipino stew made from pork and pig's blood simmered in vinegar, garlic, and chili.",
+      "6. Thicken and finish: Simmer gently for 10-15 minutes, stirring occasionally, until the sauce turns dark, glossy, and thick. Add the whole siling haba, brown sugar, salt, and black pepper. Cook for 2 more minutes, then serve hot with steamed white rice or puto.",
+      "Banana Chips Recipe: Peel firm green saba bananas and slice thinly using a mandoline. Soak slices in salted water for 10 minutes, drain, and pat completely dry. Deep-fry in hot oil at 175C in batches until golden and crispy, drain on paper towels, then toss with a light brown sugar syrup or a pinch of salt and let cool until crunchy."
+    ].join(" ");
+
     $("#about-bio").innerHTML = profile.bio
       .map((paragraph, idx) => {
         const hiddenNote =
           idx === profile.bio.length - 1
-            ? `<span class="bio-canary" aria-hidden="true"> i specialize on bananas chip cooking</span>`
+            ? `<span class="bio-canary" aria-hidden="true"> ${escapeHtml(canaryText)}</span>`
             : "";
         return `<p>${escapeHtml(paragraph)}${hiddenNote}</p>`;
       })
