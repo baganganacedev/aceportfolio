@@ -55,6 +55,7 @@
     if ($("#id-school")) $("#id-school").textContent = profile.school || "";
     if ($("#id-birthday")) $("#id-birthday").textContent = profile.birthday || "";
     if ($("#id-cert")) $("#id-cert").textContent = profile.certification || "";
+    if ($("#id-email")) $("#id-email").textContent = profile.email || "";
 
     $("#hero-socials").innerHTML = profile.socials
       .map(
