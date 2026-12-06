@@ -41,6 +41,16 @@ const PORTFOLIO_CONFIG = {
 
   skills: [
     {
+      category: "Systems Development & Databases",
+      items: [
+        "Laravel (PHP MVC)",
+        "ReactJS",
+        "SQL / MariaDB",
+        "Docker Desktop",
+        "Traefik Reverse Proxy"
+      ]
+    },
+    {
       category: "Networking & Infrastructure",
       items: [
         "LAN-Based Systems",
