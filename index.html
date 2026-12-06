@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Developer portfolio — projects, skills, experience, and contact." />
+  <title>Portfolio — Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient Grid Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-prompt">&gt;_</span>
+        <span class="brand-handle" id="nav-handle">alfredace</span>
+        <span class="brand-cursor" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" class="nav-link"><span class="nav-num">01.</span>About</a>
+        <a href="#projects" class="nav-link"><span class="nav-num">02.</span>Projects</a>
+        <a href="#experience" class="nav-link"><span class="nav-num">03.</span>Experience</a>
+        <a href="#contact" class="nav-link"><span class="nav-num">04.</span>Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-outline">Hire Me</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#about" class="mobile-link">01. About</a>
+      <a href="#projects" class="mobile-link">02. Projects</a>
+      <a href="#experience" class="mobile-link">03. Experience</a>
+      <a href="#contact" class="mobile-link">04. Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-identity">
+            <div class="hero-avatar-wrap">
+              <img
+                id="hero-photo"
+                class="hero-avatar"
+                src="assets/profile.jpg"
+                alt="Identification photo of Alfred Ace Bagangan"
+              />
+            </div>
+            <div class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-status">Available for new opportunities</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-greeting">Hi, I'm</span>
+            <span class="hero-name" id="hero-name">Alfred Ace Bagangan</span>
+            <span class="hero-role" id="hero-role">Computer Engineer</span>
+          </h1>
+
+          <p class="hero-tagline" id="hero-tagline">
+            Computer Engineering graduate passionate about building reliable software, hardware-aware systems, and modern web applications.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="terminal-card reveal" aria-label="Developer summary terminal">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="terminal-title" id="terminal-title">arivera@dev: ~</span>
+          </div>
+          <div class="terminal-body" id="terminal-body"></div>
+          <div class="terminal-footer">
+            <span class="terminal-hint">Try typing <code>help</code> below</span>
+            <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+              <label for="terminal-input" class="sr-only">Terminal command</label>
+              <span class="prompt-symbol" aria-hidden="true">$</span>
+              <input
+                type="text"
+                id="terminal-input"
+                placeholder="help | projects | skills | clear"
+                spellcheck="false"
+              />
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats Strip -->
+      <div class="container">
+        <div class="stats-strip reveal" id="stats-strip"></div>
+      </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 // ABOUT &amp; STACK</span>
+          <h2 class="section-title">Engineering with precision &amp; clarity.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <div class="id-card" aria-label="Identification Card">
+              <div class="id-card-header">
+                <span class="id-tag">ID // PROFILE</span>
+                <span class="id-badge">BS CpE</span>
+              </div>
+              <div class="id-card-body">
+                <div class="id-photo-frame">
+                  <img
+                    id="id-photo"
+                    class="id-photo"
+                    src="assets/profile.jpg"
+                    alt="Identification photo of Alfred Ace Bagangan"
+                  />
+                </div>
+                <dl class="id-meta">
+                  <div class="id-meta-row">
+                    <dt>Full Name</dt>
+                    <dd id="id-name">Alfred Ace Bagangan</dd>
+                  </div>
+                  <div class="id-meta-row">
+                    <dt>Degree</dt>
+                    <dd id="id-degree">Bachelor of Science in Computer Engineering</dd>
+                  </div>
+                  <div class="id-meta-row">
+                    <dt>Institution</dt>
+                    <dd id="id-school">International School of Asia and the Pacific</dd>
+                  </div>
+                  <div class="id-meta-row">
+                    <dt>Birthday</dt>
+                    <dd id="id-birthday">March 13, 1999</dd>
+                  </div>
+                  <div class="id-meta-row">
+                    <dt>Certification</dt>
+                    <dd id="id-cert">TESDA CSS NC II — Computer Hardware &amp; Software Technician</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="about-bio" id="about-bio"></div>
+          </div>
+
+          <div class="skills-panel reveal" id="skills-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-index">02 // SELECTED WORK</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category" id="project-filters">
+            <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all" type="button">All</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="web" type="button">Web Apps</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="systems" type="button">Systems &amp; CLI</button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="opensource" type="button">Open Source</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 // CAREER PATH</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="section-index">04 // INITIATE CONTACT</span>
+            <h2 class="section-title">Let's build something great.</h2>
+            <p class="contact-copy">
+              Have a project in mind, an open engineering role, or just want to talk systems and design? Drop a message or copy my email directly.
+            </p>
+
+            <div class="email-box">
+              <code id="contact-email">baganganace@gmail.com</code>
+              <button type="button" class="btn btn-sm btn-outline" id="copy-email-btn">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-meta">
+              <span id="contact-location">San Francisco, CA</span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name">Name</label>
+              <input type="text" id="sender-name" name="name" autocomplete="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" name="email" autocomplete="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+              </svg>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="footer-year"></span> <span id="footer-name">Alex Rivera</span>. Crafted with HTML, CSS &amp; Vanilla JS.
+      </p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <div class="modal-media" id="modal-media" hidden></div>
+      <div class="modal-meta">
+        <span class="modal-year" id="modal-year"></span>
+        <span class="modal-metrics" id="modal-metrics"></span>
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-details" id="modal-details"></p>
+      <div class="modal-tech" id="modal-tech"></div>
+      <div class="modal-links" id="modal-links"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
