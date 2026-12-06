@@ -33,7 +33,9 @@
     $("#hero-role").textContent = profile.role;
     $("#hero-tagline").textContent = profile.tagline;
     $("#terminal-title").textContent = `${profile.handle}@dev: ~`;
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`;
     $("#contact-email").textContent = profile.email;
+    if ($("#contact-email-link")) $("#contact-email-link").href = gmailUrl;
     $("#contact-location").textContent = `Based in ${profile.location}`;
     $("#footer-name").textContent = profile.name;
     $("#footer-year").textContent = new Date().getFullYear();
@@ -55,7 +57,10 @@
     if ($("#id-school")) $("#id-school").textContent = profile.school || "";
     if ($("#id-birthday")) $("#id-birthday").textContent = profile.birthday || "";
     if ($("#id-cert")) $("#id-cert").textContent = profile.certification || "";
-    if ($("#id-email")) $("#id-email").textContent = profile.email || "";
+    if ($("#id-email")) {
+      $("#id-email").textContent = profile.email || "";
+      $("#id-email").href = gmailUrl;
+    }
 
     $("#hero-socials").innerHTML = profile.socials
       .map(
@@ -367,11 +372,12 @@
 
       const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
       const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
-      window.location.href = `mailto:${cfg.profile.email}?subject=${subject}&body=${body}`;
+      const gmailCompose = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(cfg.profile.email)}&su=${subject}&body=${body}`;
+      window.open(gmailCompose, "_blank", "noopener,noreferrer");
 
       status.className = "form-status";
-      status.textContent = "Opening your email client... Thanks for reaching out!";
-      showToast("Draft opened in your email client");
+      status.textContent = "Opening Gmail compose... Thanks for reaching out!";
+      showToast("Opening Gmail compose window");
       form.reset();
     });
   }

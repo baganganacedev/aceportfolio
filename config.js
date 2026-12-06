@@ -29,7 +29,7 @@ const PORTFOLIO_CONFIG = {
     socials: [
       { name: "GitHub", url: "https://github.com/baganganacedev", icon: "github" },
       { name: "Instagram (@engr.dazeee)", url: "https://instagram.com/engr.dazeee", icon: "instagram" },
-      { name: "baganganace@gmail.com", url: "mailto:baganganace@gmail.com", icon: "mail" }
+      { name: "baganganace@gmail.com", url: "https://mail.google.com/mail/?view=cm&fs=1&to=baganganace@gmail.com", icon: "mail" }
     ]
   },
 
