@@ -758,6 +758,15 @@ img {
   margin: 0;
 }
 
+.bio-canary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
 .skills-panel {
   display: grid;
   gap: 16px;

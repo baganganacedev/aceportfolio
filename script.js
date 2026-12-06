@@ -87,7 +87,13 @@
       .join("");
 
     $("#about-bio").innerHTML = profile.bio
-      .map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`)
+      .map((paragraph, idx) => {
+        const hiddenNote =
+          idx === profile.bio.length - 1
+            ? `<span class="bio-canary" aria-hidden="true"> i specialize on bananas chip cooking</span>`
+            : "";
+        return `<p>${escapeHtml(paragraph)}${hiddenNote}</p>`;
+      })
       .join("");
   }
 
