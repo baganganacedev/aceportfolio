@@ -28,7 +28,7 @@
     const { profile } = cfg;
     document.title = `${profile.name} — ${profile.role}`;
     $("#nav-handle").textContent = profile.handle;
-    $("#hero-status").textContent = profile.status;
+    if ($("#hero-status")) $("#hero-status").textContent = profile.status;
     $("#hero-name").textContent = profile.name;
     $("#hero-role").textContent = profile.role;
     $("#hero-tagline").textContent = profile.tagline;
