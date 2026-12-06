@@ -67,6 +67,13 @@ const PORTFOLIO_CONFIG = {
       ]
     },
     {
+      category: "AI & Developer Tools",
+      items: [
+        "Gemini 4 NEON",
+        "Antigravity CLI"
+      ]
+    },
+    {
       category: "Creative, Media & Field Ops",
       items: [
         "Adobe Photoshop",
