@@ -103,12 +103,12 @@ const PORTFOLIO_CONFIG = {
       year: "2026",
       featured: true,
       image: "assets/project-htm.jpg",
-      summary: "Laravel MVC management platform built for the Hospitality and Tourism Management department to handle inventory, simulation hotel rooms, dining labs, and facility scheduling.",
-      details: "Developed a unified Command Dashboard and operations portal using the Laravel MVC framework for the Hospitality and Tourism Management (HTM) department. Features real-time room status analytics, simulation hotel room reservations, culinary & dining laboratory venue scheduling, laboratory equipment inventory & health tracking, and role-based user access control.",
-      tech: ["Laravel", "PHP MVC", "MySQL", "Blade / UI", "Inventory & Facility Mgmt"],
+      summary: "LAN-deployed Laravel MVC management platform built for the Hospitality and Tourism Management department to handle inventory, simulation hotel rooms, dining labs, and facility scheduling.",
+      details: "Developed and deployed on the campus LAN using the Laravel MVC framework and MariaDB for the Hospitality and Tourism Management (HTM) department. Features real-time room status analytics, simulation hotel room reservations, culinary & dining laboratory venue scheduling, laboratory equipment inventory & health tracking, and role-based user access control.",
+      tech: ["Laravel", "PHP MVC", "MariaDB", "LAN Deployment", "Inventory & Facility Mgmt"],
       liveUrl: "",
       repoUrl: "",
-      metrics: "Hospitality & Tourism Dept."
+      metrics: "LAN • Hospitality & Tourism Dept."
     },
     {
       id: "grms-v2",
@@ -117,12 +117,12 @@ const PORTFOLIO_CONFIG = {
       year: "2026",
       featured: true,
       image: "assets/project-grms.jpg",
-      summary: "Guidance office management platform built with ReactJS and routed via Traefik for student records, counseling sessions, appointments, and announcements.",
-      details: "Built with ReactJS and deployed behind Traefik reverse proxy for reliable service routing. Includes a centralized admin dashboard, student records management, counseling appointment scheduling, digital forms, internal messaging, announcements, reporting, and role-based access control.",
-      tech: ["ReactJS", "Traefik", "Reverse Proxy", "RBAC", "Records Management"],
+      summary: "LAN-deployed guidance office management platform built with ReactJS and routed via Traefik for student records, counseling sessions, appointments, and announcements.",
+      details: "Built with ReactJS and deployed on the local area network (LAN) behind Traefik reverse proxy for reliable internal service routing and data privacy. Includes a centralized admin dashboard, student records management, counseling appointment scheduling, digital forms, internal messaging, announcements, reporting, and role-based access control.",
+      tech: ["ReactJS", "Traefik", "LAN Deployment", "RBAC", "Records Management"],
       liveUrl: "",
       repoUrl: "",
-      metrics: "Guidance & Counseling"
+      metrics: "LAN • Guidance & Counseling"
     }
   ],
 
